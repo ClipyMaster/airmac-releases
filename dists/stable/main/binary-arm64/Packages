@@ -1,0 +1,22 @@
+Package: airmac
+Version: 0.2.0
+Architecture: arm64
+Maintainer: AirMac <noreply@airmac.invalid>
+Depends: libc6 (>= 2.31), libgcc-s1, libstdc++6
+Recommends: avahi-utils, pulseaudio-utils | pipewire-bin, curl
+Filename: pool/main/airmac_0.2.0_arm64.deb
+Size: 1283132
+MD5sum: 91527f2f51ea46e28885ae6d923449cf
+SHA1: b8b6d73bdbea00c7134e43ef7ee32e0fa3372453
+SHA256: a58d59a28101db455bcd0823deb8531ffb1cc7419076d0e1f0fc4eb3f96d8dae
+Section: net
+Priority: optional
+Homepage: https://clipymaster.github.io/airmac-releases/
+Description: Stream and control this computer from an iPhone or a browser
+ AirMac streams the screen and sound of this computer to the AirMac iPhone app
+ or any browser, and sends back mouse, trackpad and keyboard input. Works on the
+ local network and over the internet (through a Cloudflare tunnel).
+ .
+ Run "airmac" in your desktop session and scan the QR code with your iPhone.
+ Run "airmac --install-service" to start it automatically at login.
+

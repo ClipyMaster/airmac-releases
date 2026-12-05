@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AirMac</title>
+<style>
+  :root { --bg: #f7f7f8; --fg: #16161a; --muted: #5b5b66; --card: #fff; --line: #e4e4e8; --accent: #0a66ff; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #111114; --fg: #ececf1; --muted: #a0a0ab; --card: #1b1b20; --line: #2c2c33; --accent: #5b9bff; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 48px 16px 64px; }
+  h1 { font-size: 40px; margin: 0 0 4px; letter-spacing: -0.02em; }
+  .lede { color: var(--muted); font-size: 18px; margin: 0 0 32px; }
+  section { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 20px; margin: 16px 0; }
+  h2 { font-size: 18px; margin: 0 0 8px; }
+  p { margin: 8px 0; }
+  pre { background: var(--bg); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; overflow-x: auto; margin: 10px 0; }
+  code { font: 14px/1.5 ui-monospace, SFMono-Regular, Menlo, monospace; }
+  .muted { color: var(--muted); font-size: 14px; }
+  a { color: var(--accent); }
+</style>
+</head>
+<body>
+<main>
+  <h1>AirMac</h1>
+  <p class="lede">Stream and control your Mac or Linux PC from your iPhone or any browser.</p>
+
+  <section>
+    <h2>Install with one line</h2>
+    <p>On a Mac, or Linux with Debian/Ubuntu (adds the apt repository, so updates come with <code>apt upgrade</code>):</p>
+    <pre><code>curl -fsSL https://clipymaster.github.io/airmac-releases/install.sh | sh</code></pre>
+    <p>Then run <code>airmac</code> and scan the QR code with your iPhone camera.</p>
+  </section>
+
+  <section>
+    <h2>Or with Node.js</h2>
+    <pre><code>npx airmac</code></pre>
+  </section>
+
+  <section>
+    <h2>Or with apt directly</h2>
+<pre><code>sudo install -d -m 0755 /etc/apt/keyrings
+curl -fsSL https://clipymaster.github.io/airmac-releases/airmac.gpg | sudo tee /etc/apt/keyrings/airmac.gpg >/dev/null
+echo "deb [signed-by=/etc/apt/keyrings/airmac.gpg] https://clipymaster.github.io/airmac-releases stable main" | sudo tee /etc/apt/sources.list.d/airmac.list
+sudo apt update &amp;&amp; sudo apt install airmac</code></pre>
+  </section>
+
+  <section>
+    <h2>Start automatically</h2>
+    <pre><code>airmac --install-service</code></pre>
+    <p class="muted">Uses a LaunchAgent on macOS and a systemd user service on Linux. Undo with <code>airmac --uninstall-service</code>.</p>
+  </section>
+
+  <section>
+    <h2>Requirements</h2>
+    <p class="muted">macOS 13 or newer (Apple silicon or Intel). Linux x86-64 or ARM64 with an X11 desktop session (Debian 11 / Ubuntu 20.04 or newer); on Wayland choose the "on Xorg" session at login. Downloads: <a href="https://github.com/ClipyMaster/airmac-releases/releases/latest">latest release</a>.</p>
+  </section>
+</main>
+</body>
+</html>

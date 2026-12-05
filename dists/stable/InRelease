@@ -1,0 +1,41 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA256
+
+Architectures: amd64 arm64
+Codename: stable
+Components: main
+Date: Sat, 05 Dec 2026 18:05:13 +0000
+Label: AirMac
+Origin: AirMac
+Suite: stable
+MD5Sum:
+ c18a95c07e5cf41fea50e35bc3afc4cd              142 Release
+ b6c194e561510f6cf9e1b87f122217c2              964 main/binary-amd64/Packages
+ 2da6489ef17b69f7e00985ac30ebf15a              651 main/binary-amd64/Packages.gz
+ 218152abbe484c12128e7df6d17c010e              964 main/binary-arm64/Packages
+ 7f379869c9816277c2003792d3b28c0e              651 main/binary-arm64/Packages.gz
+SHA1:
+ af216c87d14744897be1eff047b53f175e8df084              142 Release
+ cd356e76d4745aca8b1eca423ee1b84bdb509c60              964 main/binary-amd64/Packages
+ 7e253bb164abbb9099e0dc416182514a03178e00              651 main/binary-amd64/Packages.gz
+ 27c5effeed2befd97fab26d030f8942f1002c20c              964 main/binary-arm64/Packages
+ dd4fe1e19923d16a0b3f4ee9b8ade6295d4d9a92              651 main/binary-arm64/Packages.gz
+SHA256:
+ 71fa5603e000e90069ba6cf2c83b8d8d2bc24c3fe5014a8fcd7bae6e3d25f891              142 Release
+ 5c9ccff1abe9023983b214f456451c6f13f839733ea4aad629ec31dca0b9a2df              964 main/binary-amd64/Packages
+ 562cc74d8f1e244b6f53c6cf4e5d07d3db6aad2f9eb59ab21946985885b1c001              651 main/binary-amd64/Packages.gz
+ 4754f00ef522684846370e06f10499613da01d7d26020bcbab5c07b73a336f6b              964 main/binary-arm64/Packages
+ 942a4d27a9e1f6fb330056d84c134cd46d48bfd05c159868260218a426f3aee9              651 main/binary-arm64/Packages.gz
+SHA512:
+ e65b9fb0a8df416140565a06631844fe1903755aad6639a8a233b853f29dd0f7f071218e1d43bf3a4d98b445a4d3ba45cf3fc4e0fd037fca7f12d3a5c382e452              142 Release
+ 057b1061a079a1bb19299d387746db4183ac9ddbe7c62a4aae40f0944a0215a7c7ee638e2ed2b7ecfcd8bfa2ac9ca6bca5b31f87c2d8de33088fe764a9784fbd              964 main/binary-amd64/Packages
+ 73a4dd04556cb5dcf6abb5fa55afbba81a4e5f3f82bb24f94155e31b01989709deba1cad571e079e956bfee6d9762cb1cdc1ca4f9ab3f5ebded4d8b96daf98dd              651 main/binary-amd64/Packages.gz
+ e450769e886d72f449129d1faf4f558c62f284099b3a7db22a74b718aeb9a8475cb4ea294c07d294317ed116c44e3324b29b504bf282a7432b46539822babe2c              964 main/binary-arm64/Packages
+ afeb88c44001751b0a30ed0b488b60150d9dbf029b4d7eaa03fa1027d0aaf9dbadabbea7bce2f808b0647cd5349b3bc426f405c14de30b3a94eddf3d4c0d7b57              651 main/binary-arm64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iI4EARYIADYWIQSUef7cb/c0gqjQ4w07LkdJNzPqBQUCaxRSWRgccmVsZWFzZXNA
+YWlybWFjLmludmFsaWQACgkQOy5HSTcz6gUfGwEAgk+JCnXbia4fv40hXerqKCRz
+9x+4H6YG9GBbM7OmmbAA/1GhoJTbU0QEQ/w2wI+xBSE/a472wkgX7+1lbwpPhZ0H
+=VYmW
+-----END PGP SIGNATURE-----
