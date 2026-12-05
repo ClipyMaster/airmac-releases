@@ -33,7 +33,7 @@ else
   mkdir -p "$dest"
   tmp=$(mktemp -d)
   trap 'rm -rf "$tmp"' EXIT
-  say "Downloading AirMac for $a…"
+  say "Downloading AirMac for ${a}…"
   curl -fsSL -o "$tmp/airmac.gz" "$RELEASES/airmac-$a.gz"
   curl -fsSL -o "$tmp/SHA256SUMS" "$RELEASES/SHA256SUMS"
   want=$(grep " airmac-$a.gz\$" "$tmp/SHA256SUMS" | cut -d' ' -f1)
